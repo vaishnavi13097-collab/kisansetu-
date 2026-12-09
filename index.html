@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>KisanSetu – Transparent Market for Farmers</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <h1>KisanSetu</h1>
+  <p>See where every rupee goes between the farm and the plate.</p>
+  <nav><a href="#prices">Price board</a><a href="#calc">Price breakdown</a><a href="#listings">Farmer listings</a><a href="#ledger">Deal ledger</a></nav>
+</header>
+<main>
+<section id="prices">
+  <h2>Price board (₹ per quintal)</h2>
+  <p class="note">Sample data for the demo. A real version can load live mandi rates from Agmarknet.</p>
+  <div class="wrap"><table id="priceTable"><thead><tr><th>Crop</th><th>MSP</th><th>Mandi</th><th>Retail</th><th>Farmer's share of retail</th></tr></thead><tbody></tbody></table></div>
+</section>
+
+<section id="calc">
+  <h2>Price breakdown</h2>
+  <div class="row">
+    <label>Crop <select id="cCrop"></select></label>
+    <label>Quantity (quintals) <input id="cQty" type="number" min="1" value="10"></label>
+    <label>Price you get (₹/quintal) <input id="cPrice" type="number" min="1"></label>
+  </div>
+  <button id="cGo">Show breakdown</button>
+  <div id="cOut" aria-live="polite"></div>
+</section>
+
+<section id="listings">
+  <h2>Farmer listings</h2>
+  <form id="lForm" class="row">
+    <label>Farmer name <input id="lName" required maxlength="40"></label>
+    <label>Village <input id="lVillage" required maxlength="40"></label>
+    <label>Crop <select id="lCrop"></select></label>
+    <label>Quantity (quintals) <input id="lQty" type="number" min="1" required></label>
+    <label>Asking price (₹/quintal) <input id="lAsk" type="number" min="1" required></label>
+    <button type="submit">Add listing</button>
+  </form>
+  <div id="lList" class="cards"></div>
+</section>
+
+<section id="ledger">
+  <h2>Deal ledger</h2>
+  <p class="note">Every deal is public and chained to the one before it with a hash, so an edited record breaks the chain.</p>
+  <div class="row"><button id="verify">Check ledger</button><span id="vOut" aria-live="polite"></span></div>
+  <div class="wrap"><table id="lgTable"><thead><tr><th>#</th><th>Farmer</th><th>Buyer</th><th>Crop</th><th>Qty</th><th>Price</th><th>Hash</th></tr></thead><tbody></tbody></table></div>
+</section>
+</main>
+<footer>Hack2Skill hackathon project · works offline, no server needed · data stays in your browser</footer>
+<script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,36 @@
+:root{--ink:#1c2a21;--green:#2b6a3d;--leaf:#e6f0e3;--gold:#d9a21b;--bg:#f7f8f3;--line:#cfd8cb;--red:#b3402f}
+*{box-sizing:border-box}
+body{margin:0;font:16px/1.55 system-ui,Segoe UI,Roboto,sans-serif;color:var(--ink);background:var(--bg)}
+header{background:var(--green);color:#fff;padding:2rem 1rem 1rem;text-align:center}
+h1{font:700 2.6rem Georgia,serif;margin:0}
+header p{margin:.3rem 0 1rem;opacity:.9}
+nav a{color:#fff;margin:0 .6rem;text-decoration:underline;text-underline-offset:4px}
+main{max-width:980px;margin:auto;padding:0 1rem}
+section{padding:2rem 0;border-bottom:1px solid var(--line)}
+h2{font:700 1.5rem Georgia,serif;margin:0 0 .6rem}
+.note{color:#55665a;font-size:.9rem;margin:.2rem 0 .8rem}
+.wrap{overflow-x:auto}
+table{border-collapse:collapse;width:100%;background:#fff}
+th,td{padding:.55rem .7rem;border-bottom:1px solid var(--line);text-align:left;font-size:.92rem}
+th{background:var(--leaf)}
+td.hash{font-family:ui-monospace,Consolas,monospace;font-size:.8rem}
+.row{display:flex;flex-wrap:wrap;gap:.8rem;align-items:flex-end;margin-bottom:.8rem}
+label{display:flex;flex-direction:column;font-size:.85rem;gap:.2rem}
+input,select{padding:.5rem;border:1px solid var(--line);border-radius:6px;font:inherit;min-width:150px;background:#fff}
+button{background:var(--gold);color:var(--ink);border:0;border-radius:6px;padding:.6rem 1rem;font:600 .95rem inherit;cursor:pointer}
+button:hover{filter:brightness(.95)}
+:focus-visible{outline:3px solid var(--green);outline-offset:2px}
+.bar{display:flex;height:34px;border-radius:6px;overflow:hidden;margin:.8rem 0}
+.bar span{display:flex;align-items:center;justify-content:center;font-size:.75rem;color:#fff;overflow:hidden;white-space:nowrap}
+.legend{display:flex;flex-wrap:wrap;gap:.4rem 1rem;font-size:.85rem}
+.legend i{display:inline-block;width:12px;height:12px;border-radius:3px;margin-right:.3rem}
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:1rem;margin-top:1rem}
+.card{background:#fff;border:1px solid var(--line);border-radius:8px;padding:1rem}
+.card h3{margin:0 0 .3rem;font-size:1.05rem}
+.badge{display:inline-block;padding:.1rem .5rem;border-radius:99px;font-size:.78rem;font-weight:600}
+.fair{background:#d6ecd6;color:#1d5a2b}.high{background:#f6dcd6;color:var(--red)}.low{background:#fbefc9;color:#7a5600}
+.deal{display:flex;gap:.4rem;margin-top:.6rem;flex-wrap:wrap}
+.deal input{min-width:0;flex:1}
+.ok{color:#1d5a2b;font-weight:600}.bad{color:var(--red);font-weight:600}
+footer{text-align:center;padding:1.5rem 1rem;font-size:.85rem;color:#55665a}
+@media (prefers-reduced-motion:no-preference){.bar span{transition:flex .5s}}
